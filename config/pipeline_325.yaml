@@ -1,0 +1,32 @@
+# Two-Stage Classification Pipeline Configuration
+# Based on Pipeline 325 from Project Phoenix
+
+pipeline_name: "two_stage_classification"
+
+models:
+  base_dir: "data/models"
+  tokenizer: "nlpaueb/bert-base-greek-uncased-v1"
+  rough_model_path: "classification/rough_model"
+  fine_model_path: "classification/fine_model"
+
+thresholds:
+  algo_threshold: 0.8        # Main threshold for correction algorithm
+  algo_sub_threshold: 0.5    # Sub-threshold for neighboring pages
+  rough_threshold: 0.8       # Threshold for rough classification
+  fine_threshold: 0.55       # Threshold for fine classification
+
+gpu:
+  enabled: true
+  memory_limit_mb: 9216      # 9GB GPU memory limit
+
+processing:
+  batch_size: 16
+  max_length: 512
+
+logging:
+  level: "INFO"
+  file: "logs/classification.log"
+  console: true
+
+# Note: API keys should be set as environment variables
+# AZURE_OPENAI_API_KEY, AZURE_OPENAI_ENDPOINT, OPENAI_API_KEY

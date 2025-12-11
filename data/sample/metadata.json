@@ -1,0 +1,68 @@
+[
+  {
+    "doc_id": 1001,
+    "doc_type": "contract",
+    "contract_date": "23/05/2011",
+    "date_format": "mixed",
+    "lender": "Ελένη Δημητρίου",
+    "borrower": "Ιωάννης Αντωνίου",
+    "num_pages": 3
+  },
+  {
+    "doc_id": 1002,
+    "doc_type": "contract",
+    "contract_date": "10/06/2022",
+    "date_format": "mixed",
+    "lender": "Αικατερίνη Χριστοδούλου",
+    "borrower": "Σοφία Παναγιώτου",
+    "num_pages": 8
+  },
+  {
+    "doc_id": 1003,
+    "doc_type": "contract",
+    "contract_date": "07/12/2006",
+    "date_format": "textual",
+    "lender": "Γεώργιος Παπαδόπουλος",
+    "borrower": "Ελένη Δημητρίου",
+    "num_pages": 8
+  },
+  {
+    "doc_id": 1004,
+    "doc_type": "contract",
+    "contract_date": "06/08/2015",
+    "date_format": "mixed",
+    "lender": "Σοφία Παναγιώτου",
+    "borrower": "Κωνσταντίνος Ανδρέου",
+    "num_pages": 4
+  },
+  {
+    "doc_id": 1005,
+    "doc_type": "contract",
+    "contract_date": "12/01/2013",
+    "date_format": "mixed",
+    "lender": "Δημήτριος Μιχαήλ",
+    "borrower": "Ιωάννης Αντωνίου",
+    "num_pages": 8
+  },
+  {
+    "doc_id": 2001,
+    "doc_type": "financial",
+    "invoice_date": "24/09/2011",
+    "customer": "Σοφία Παναγιώτου",
+    "total": 4688.262933617805
+  },
+  {
+    "doc_id": 2002,
+    "doc_type": "financial",
+    "invoice_date": "08/12/2016",
+    "customer": "Γεώργιος Παπαδόπουλος",
+    "total": 8400.108114535562
+  },
+  {
+    "doc_id": 2003,
+    "doc_type": "financial",
+    "invoice_date": "28/06/2009",
+    "customer": "Αικατερίνη Χριστοδούλου",
+    "total": 1861.852122592667
+  }
+]
